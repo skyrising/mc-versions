@@ -3145,6 +3145,15 @@
       "servers": [
         "26.4-pre-2"
       ]
+    },
+    {
+      "version": 351,
+      "clients": [
+        "26.4-pre-3"
+      ],
+      "servers": [
+        "26.4-pre-3"
+      ]
     }
   ]
 }
