@@ -79,6 +79,28 @@
   ],
   "manifests": [
     {
+      "assetHash": "577fb9da45710fe8d3fe258d4e4d604733ac1109",
+      "assetIndex": "29",
+      "downloads": "e2f97b80f2114f1564f0815f2a00d6a2d17e0ab6",
+      "downloadsId": 1,
+      "hash": "33ebff402b2015a939949df8317af17b9ca1a1b5",
+      "lastModified": "2026-12-07T15:59:07+00:00",
+      "time": "2025-12-09T12:23:30+00:00",
+      "type": "release",
+      "url": "https://skyrising.github.io/mc-versions/manifest/3/3/ebff402b2015a939949df8317af17b9ca1a1b5/1.21.11.json"
+    },
+    {
+      "assetHash": "8afac1416c7faaa0194ed36da76d8b3edf0eed32",
+      "assetIndex": "29",
+      "downloads": "e2f97b80f2114f1564f0815f2a00d6a2d17e0ab6",
+      "downloadsId": 1,
+      "hash": "35219f07889146c2a15d7489d7bb79aecd7acfd2",
+      "lastModified": "2026-12-03T12:37:43+00:00",
+      "time": "2025-12-09T12:23:30+00:00",
+      "type": "release",
+      "url": "https://skyrising.github.io/mc-versions/manifest/3/5/219f07889146c2a15d7489d7bb79aecd7acfd2/1.21.11.json"
+    },
+    {
       "assetHash": "35f6c72a414650be5caacb0f29d84a18737b75d3",
       "assetIndex": "29",
       "downloads": "e2f97b80f2114f1564f0815f2a00d6a2d17e0ab6",

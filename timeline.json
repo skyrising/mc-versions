@@ -7228,5 +7228,17 @@
     "type": "pre-release",
     "normalizedVersion": "26.4.0-pre.3",
     "releaseTime": "2026-12-01T13:01:32+00:00"
+  },
+  {
+    "id": "26.4-rc-1",
+    "type": "release-candidate",
+    "normalizedVersion": "26.4.0-rc.1",
+    "releaseTime": "2026-12-03T12:29:10+00:00"
+  },
+  {
+    "id": "26.4-rc-2",
+    "type": "release-candidate",
+    "normalizedVersion": "26.4.0-rc.2",
+    "releaseTime": "2026-12-07T15:21:27+00:00"
   }
 ]
