@@ -7240,5 +7240,11 @@
     "type": "release-candidate",
     "normalizedVersion": "26.4.0-rc.2",
     "releaseTime": "2026-12-07T15:21:27+00:00"
+  },
+  {
+    "id": "26.4",
+    "type": "release",
+    "normalizedVersion": "26.4.0",
+    "releaseTime": "2026-12-08T09:55:40+00:00"
   }
 ]
