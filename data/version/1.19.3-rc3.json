@@ -73,6 +73,17 @@
   ],
   "manifests": [
     {
+      "assetHash": "55a732541a0547ed0d704a998bbafe22862e9e5b",
+      "assetIndex": "2",
+      "downloads": "c03ac00fdce86d0482c7e4852799813e817ac1a3",
+      "downloadsId": 1,
+      "hash": "3d2160b1f8602e66b5f1fd916dde5da4032d9e68",
+      "lastModified": "2026-12-08T10:09:59+00:00",
+      "time": "2022-12-06T10:24:01+00:00",
+      "type": "snapshot",
+      "url": "../manifest/3/d/2160b1f8602e66b5f1fd916dde5da4032d9e68/1.19.3-rc3.json"
+    },
+    {
       "assetHash": "363190331fc46cf58cb6694cf2c83d3379fd14c1",
       "assetIndex": "2",
       "downloads": "c03ac00fdce86d0482c7e4852799813e817ac1a3",
