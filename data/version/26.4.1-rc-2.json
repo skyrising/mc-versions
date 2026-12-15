@@ -73,6 +73,17 @@
   ],
   "manifests": [
     {
+      "assetHash": "b825ccb6882bf4f5a25e720cd47c8b016abd0903",
+      "assetIndex": "36",
+      "downloads": "71721ed6b5db72ec160b6f779844f0cdf4ce90d5",
+      "downloadsId": 1,
+      "hash": "2400942f328f845439191be75b5a8f20197d315e",
+      "lastModified": "2026-12-15T14:46:40+00:00",
+      "time": "2026-12-14T14:09:59+00:00",
+      "type": "snapshot",
+      "url": "../manifest/2/4/00942f328f845439191be75b5a8f20197d315e/26.4.1-rc-2.json"
+    },
+    {
       "assetHash": "297a2969e557f1baeaec6ba5dd45c847606e0905",
       "assetIndex": "36",
       "downloads": "71721ed6b5db72ec160b6f779844f0cdf4ce90d5",
@@ -84,7 +95,9 @@
       "url": "../manifest/8/b/20b219b5f3356525531535c0b6a4e10b290552/26.4.1-rc-2.json"
     }
   ],
-  "next": [],
+  "next": [
+    "26.4.1-rc-3"
+  ],
   "normalizedVersion": "26.4.1-rc.2",
   "previous": [
     "26.4.1-rc-1"
