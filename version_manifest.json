@@ -6,11 +6,19 @@
     "alpha_server": "server-a0.2.8",
     "old_beta": "b1.9-pre6",
     "snapshot": "26.4.1-rc-4",
-    "release": "26.4",
+    "release": "26.4.1",
     "pending": "1.19_deep_dark_experimental_snapshot-1",
     "unobfuscated": "1.21.11_unobfuscated"
   },
   "versions": [
+    {
+      "id": "26.4.1",
+      "type": "release",
+      "url": "https://skyrising.github.io/mc-versions/version/manifest/26.4.1.json",
+      "time": "2026-12-17T14:36:40+00:00",
+      "releaseTime": "2026-12-17T14:36:40+00:00",
+      "details": "https://skyrising.github.io/mc-versions/version/26.4.1.json"
+    },
     {
       "id": "26.4.1-rc-4",
       "type": "snapshot",
