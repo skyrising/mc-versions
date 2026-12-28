@@ -62,7 +62,7 @@
     "org.lwjgl:lwjgl-openal:3.4.3",
     "org.lwjgl:lwjgl-opengl:3.4.3",
     "org.lwjgl:lwjgl-sdl:3.4.3",
-    "org.lwjgl:lwjgl-shaderc:3.4.3",
+    "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1",
     "org.lwjgl:lwjgl-spvc:3.4.3",
     "org.lwjgl:lwjgl-stb:3.4.3",
     "org.lwjgl:lwjgl-vma:3.4.3",
@@ -71,6 +71,17 @@
     "org.slf4j:slf4j-api:2.0.17"
   ],
   "manifests": [
+    {
+      "assetHash": "c6e3361423de4b9b3b35cef61806a8f7f59dd4a7",
+      "assetIndex": "34",
+      "downloads": "b31e8d6f373fead3f23887198b0def01155cee10",
+      "downloadsId": 1,
+      "hash": "52b2d36cb9ebd7d0ce77784c700ea3640443e33d",
+      "lastModified": "2026-12-28T16:20:28+00:00",
+      "time": "2026-09-04T11:54:52+00:00",
+      "type": "snapshot",
+      "url": "../manifest/5/2/b2d36cb9ebd7d0ce77784c700ea3640443e33d/26.3-pre-2.json"
+    },
     {
       "assetHash": "56132402bccfa768f4c4d8f2a9db1f9df3fa8dfe",
       "assetIndex": "34",
