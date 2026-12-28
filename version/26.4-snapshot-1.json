@@ -62,7 +62,7 @@
     "org.lwjgl:lwjgl-openal:3.4.3",
     "org.lwjgl:lwjgl-opengl:3.4.3",
     "org.lwjgl:lwjgl-sdl:3.4.3",
-    "org.lwjgl:lwjgl-shaderc:3.4.3",
+    "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1",
     "org.lwjgl:lwjgl-spvc:3.4.3",
     "org.lwjgl:lwjgl-stb:3.4.3",
     "org.lwjgl:lwjgl-vma:3.4.3",
@@ -71,6 +71,17 @@
     "org.slf4j:slf4j-api:2.0.17"
   ],
   "manifests": [
+    {
+      "assetHash": "4a837b5f0e520f3a6101f57ec421bc3357f2f5c7",
+      "assetIndex": "35",
+      "downloads": "248c7ff589b007ed125ad1f37cd2e76c6ccf4c1d",
+      "downloadsId": 1,
+      "hash": "8a6640ac04496223e303255bae9951471071a06a",
+      "lastModified": "2026-12-28T16:20:25+00:00",
+      "time": "2026-09-22T13:38:53+00:00",
+      "type": "snapshot",
+      "url": "https://skyrising.github.io/mc-versions/manifest/8/a/6640ac04496223e303255bae9951471071a06a/26.4-snapshot-1.json"
+    },
     {
       "assetHash": "01f216d1f3260dbc4690891351817944fdb82c98",
       "assetIndex": "35",
